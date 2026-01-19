@@ -1,0 +1,7 @@
+# all path:
+/*
+  X-Frame-Options: SAMEORIGIN
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless
+  # headers:
+  # Set-Cookie: name=value;
